@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Murtaza Medical Complex Laboratory</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+background:#f5f9fc;
+color:#333;
+}
+
+.hero{
+background:linear-gradient(135deg,#0066cc,#00a86b);
+color:white;
+text-align:center;
+padding:70px 20px;
+}
+
+.hero h1{
+font-size:48px;
+animation:fadeDown 1.2s;
+}
+
+.tagline{
+font-size:24px;
+font-weight:bold;
+margin-top:15px;
+animation:fadeUp 1.5s;
+}
+
+.info{
+margin-top:20px;
+font-size:20px;
+animation:fadeUp 2s;
+}
+
+.btns{
+margin-top:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 25px;
+margin:8px;
+background:white;
+color:#0066cc;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}<section class="container">
+
+<h2 class="section-title">
+Our Facility
+</h2>
+
+<div style="text-align:center;">
+
+<img src="building.jpg"
+style="
+width:100%;
+max-width:900px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+">
+
+</div>
+
+</section>
+
+.sample-section{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:40px;
+padding:70px 20px;
+flex-wrap:wrap;
+}
+
+.sample-text{
+flex:1;
+min-width:300px;
+}
+
+.sample-text h2{
+font-size:55px;
+color:#0066cc;
+margin-bottom:20px;
+}
+
+.sample-text p{
+font-size:22px;
+line-height:1.7;
+}
+
+.sample-image{
+flex:1;
+text-align:center;
+}
+
+.sample-image img{
+width:100%;
+max-width:700px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+animation:float 3s infinite;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:60px 20px;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+color:#0066cc;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#00a86b;
+margin-bottom:10px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+table th{
+background:#0066cc;
+color:white;
+padding:15px;
+}
+
+table td{
+padding:12px;
+border:1px solid #ddd;
+}
+
+.contact{
+background:#0066cc;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+footer{
+background:#003366;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+.floating-whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:60px;
+height:60px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+z-index:999;
+}
+
+.floating-location{
+position:fixed;
+bottom:90px;
+right:20px;
+width:60px;
+height:60px;
+background:#0066cc;
+color:white;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+text-decoration:none;
+z-index:999;
+}
+
+@keyframes float{
+50%{transform:translateY(-10px);}
+}
+
+@keyframes fadeDown{
+from{opacity:0;transform:translateY(-30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:32px;
+}
+
+.tagline{
+font-size:20px;
+}
+
+.sample-text{
+text-align:center;
+}
+
+.sample-text h2{
+font-size:35px;
+}
+
+.sample-text p{
+font-size:18px;
+}
+
+.btn{
+display:block;
+max-width:250px;
+margin:10px auto;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<h1>Murtaza Medical Complex Laboratory</h1>
+
+<p class="tagline">Accurate Testing, Trusted Results.</p>
+
+<div class="info">
+🕘 Monday - Sunday | 9:00 AM - 11:00 PM<br><br>
+🏠 Home Sample Collection Available
+</div>
+
+<div class="btns">
+
+<a href="tel:+923089193195" class="btn">📞 Call Now</a>
+
+<a href="https://wa.me/923089193195" class="btn">💬 WhatsApp</a>
+
+<a href="https://share.google/Jxiz2XfOMZH66CHqD" class="btn">📍 Location</a>
+
+</div>
+
+</section>
+
+<section class="sample-section">
+
+<div class="sample-text">
+
+<h2>HOME SAMPLE COLLECTION</h2>
+
+<p>
+Our trained staff visits your home for safe,
+professional and convenient sample collection.
+Fast, reliable and trusted laboratory services at your doorstep.
+</p>
+
+</div>
+
+<div class="sample-image">
+
+<img src="home-sample.png" alt="Home Sample Collection">
+
+</div>
+
+</section><section class="container">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="card">
+
+<p style="font-size:18px;line-height:1.8;">
+
+Murtaza Medical Complex Laboratory is committed to providing
+accurate, reliable and timely diagnostic services using modern
+laboratory technology and professional expertise.
+
+Our mission is to support better healthcare by delivering
+high-quality laboratory testing with fast reporting and
+excellent patient care.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="container">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🩸 Hematology</h3>
+<p>
+CBC, ESR, Blood Grouping,
+Coagulation Profile and more.
+</p>
+</div>
+
+<div class="card">
+<h3>🧪 Clinical Chemistry</h3>
+<p>
+Blood Sugar, LFT, RFT,
+Lipid Profile and routine chemistry tests.
+</p>
+</div>
+
+<div class="card">
+<h3>🔬 Special Chemistry</h3>
+<p>
+HbA1c, Vitamin D,
+Vitamin B12, Hormonal Assays.
+</p>
+</div>
+
+<div class="card">
+<h3>🧫 Histopathology</h3>
+<p>
+Biopsy Examination,
+Cytology and Tissue Analysis.
+</p>
+</div>
+
+<div class="card">
+<h3>🦠 Microbiology</h3>
+<p>
+Urine Culture,
+Blood Culture and Sensitivity Testing.
+</p>
+</div>
+
+<div class="card">
+<h3>🧬 Serology</h3>
+<p>
+Hepatitis Profile,
+Dengue, Typhoid, CRP and ASO.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="container">
+
+<h2 class="section-title">Why Choose Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>✅ Accurate Results</h3>
+<p>
+Reliable and precise laboratory testing.
+</p>
+</div>
+
+<div class="card">
+<h3>⚡ Fast Reporting</h3>
+<p>
+Quick turnaround time for patient reports.
+</p>
+</div>
+
+<div class="card">
+<h3>🏥 Modern Equipment</h3>
+<p>
+Advanced laboratory analyzers and technology.
+</p>
+</div>
+
+<div class="card">
+<h3>👨‍⚕️ Professional Staff</h3>
+<p>
+Experienced and trained laboratory professionals.
+</p>
+</div>
+
+<div class="card">
+<h3>🏠 Home Sample Collection</h3>
+<p>
+Convenient sample collection at your doorstep.
+</p>
+</div>
+
+<div class="card">
+<h3>💰 Affordable Pricing</h3>
+<p>
+Quality testing services at reasonable rates.
+</p>
+</div>
+
+</div>
+
+</section><section class="container">
+
+<h2 class="section-title">Test Rates</h2>
+
+<table>
+
+<tr>
+<th>Test Name</th>
+<th>Rate (PKR)</th>
+</tr>
+
+<tr>
+<td>CBC</td>
+<td>1000</td>
+</tr>
+
+<tr>
+<td>LFT</td>
+<td>2500</td>
+</tr>
+
+<tr>
+<td>RFT</td>
+<td>2500</td>
+</tr>
+
+<tr>
+<td>HbA1c</td>
+<td>2000</td>
+</tr>
+
+<tr>
+<td>Beta HCG</td>
+<td>2500</td>
+</tr>
+
+<tr>
+<td>Lipid Profile</td>
+<td>2500</td>
+</tr>
+
+<tr>
+<td>Coagulation Profile</td>
+<td>3000</td>
+</tr>
+
+<tr>
+<td>TFT (TSH, T3, T4)</td>
+<td>4200</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="container">
+
+<h2 class="section-title">Our Laboratory Equipment</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🧪 Microlab 300</h3>
+<p>
+Advanced Clinical Chemistry Analyzer for reliable and accurate testing.
+</p>
+</div>
+
+<div class="card">
+<h3>🩸 AC Smart Max</h3>
+<p>
+Modern Hematology Analyzer for fast and precise blood testing.
+</p>
+</div>
+
+<div class="card">
+<h3>🔬 Finecare 2</h3>
+<p>
+Immunofluorescence Analyzer for specialized laboratory investigations.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2 style="font-size:40px;margin-bottom:25px;">
+Contact Us
+</h2>
+
+<p style="font-size:20px;line-height:1.8;">
+
+📍 Abubakar Avenue, Main Commercial Plaza 21<br>
+
+Abubakar Block, Bahria Town Phase 8<br>
+
+Rawalpindi
+
+</p>
+
+<br>
+
+<p style="font-size:22px;">
+📞 0308-9193195
+</p>
+
+<br>
+
+<p style="font-size:20px;">
+🕘 Monday - Sunday | 9:00 AM - 11:00 PM
+</p>
+
+<br><br>
+
+<a href="tel:+923089193195" class="btn">
+📞 Call Now
+</a>
+
+<a href="https://wa.me/923089193195" class="btn">
+💬 WhatsApp
+</a>
+
+<a href="https://share.google/Jxiz2XfOMZH66CHqD" class="btn">
+📍 View Location
+</a>
+
+</section>
+
+<footer>
+
+<h3>Murtaza Medical Complex Laboratory</h3>
+
+<br>
+
+<p>
+Accurate Testing, Trusted Results.
+</p>
+
+<br>
+
+<p>
+© 2026 All Rights Reserved
+</p>
+
+</footer>
+
+<a href="https://wa.me/923089193195" class="floating-whatsapp">
+💬
+</a>
+
+<a href="https://share.google/Jxiz2XfOMZH66CHqD" class="floating-location">
+📍
+</a>
+
+</body>
+</html>
